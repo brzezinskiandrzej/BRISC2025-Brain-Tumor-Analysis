@@ -48,7 +48,7 @@ Po audycie duplikatów i podobieństwa obrazów zachowano:
 
 Z detekcji i segmentacji wyłączono 109 aktywnych obrazów z grup o sprzecznych maskach (9 train, 100 test). Podział nie jest losowany na nowo. SHA-256 manifestu datasetu: `4eaa0c3b88ce1fd246d90382c1dcd1010cc126fff1bd3a4a415159661ca8b605`. Fingerprint podziału: `7399cf02394605c8a9c9dbc3ce316ff896c24a811b983ea52a18269def8f4118`.
 
-Nie dołączono MRI do Git ani Release. Odtworzenie danych polega na pobraniu v6, weryfikacji 15 586 plików według manifestu i użyciu zachowanych tabel preprocessingu. Nie wykonuje się ponownie EDA, grupowania, losowania podziału ani treningu. Status licencji i prywatności: [LICENSES_AND_PRIVACY.md](docs/LICENSES_AND_PRIVACY.md).
+Nie dołączono MRI do Git ani Release. Odtworzenie danych polega na pobraniu v6, weryfikacji 15 586 plików według manifestu i użyciu zachowanych tabel preprocessingu. Nie wykonuje się ponownie EDA, grupowania, losowania podziału ani treningu. Metadane Kaggle potwierdzają licencję **CC BY 4.0 dla v6**; obrazy wykluczono ze względu na ustalenia prywatności. Potwierdzenie i warunki: [LICENSES_AND_PRIVACY.md](docs/LICENSES_AND_PRIVACY.md).
 
 ## Architektura i preprocessing
 
@@ -149,6 +149,8 @@ Ograniczenia: brak ID pacjenta (grupy podobieństwa nie gwarantują rozłączno�
 **Demo Package** obejmuje trzy zamrożone checkpointy, freeze, wymagane raporty VI/VII, predykcje referencyjne (w tym boxy i spakowane maski), rejestr 39 przykładów, tabelę podziału, konfigurację XAI, manifest datasetu i historyczny smoke test VIII. Trzy wagi same nie wystarczają do startu.
 
 **Research Package** jest samodzielny i obejmuje Demo oraz zachowane modele porównawcze i powtórzenia seedów, metadane Optuny i ablation, konfiguracje, wyniki walidacji/testu, kalibrację, bootstrap, numeryczne mapy XAI i raporty. Nie zawiera surowych MRI, nakładek na MRI, tymczasowych checkpointów ani wag nieudanych/pruned prób. Niektóre wymagane `last.pt` zawierają stan optymalizatora; pozostają niezmienione, ponieważ ich dokładne bajty są objęte zapisanym SHA-256. Pozostałe zbędne `last.pt` wykluczono.
+
+Do Release dołączono `LICENSES_ADDENDUM_v1.0.0.md` z potwierdzeniem CC BY 4.0 dla v6; uzupełnia on pierwotny zapis audytu licencji wewnątrz niezmienionych archiwów.
 
 Pełna lista: [artifacts.csv](manifests/artifacts.csv), [Demo](manifests/demo.json), [Research](manifests/research.json), [wykluczenia](manifests/excluded.json). Części Research pobiera się razem — nie są alternatywnymi wersjami. Pliki binarne dystrybuowane są jako assety Release **v1.0.0**, poza historią Git.
 

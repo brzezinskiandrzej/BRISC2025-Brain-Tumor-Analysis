@@ -4,7 +4,7 @@ BRISC2025 — projekt analizy guzów mózgu; repozytorium właściciela: brzezin
 
 Właściciel wybrał udostępnienie projektu na AGPL-3.0. Tekst licencji: [LICENSE](LICENSE). Ultralytics YOLO11 / Ultralytics 8.3.200 wykorzystano do detekcji i wytrenowania zachowanych modeli YOLO; zachowaj powiadomienia właściwe dla tego komponentu. Pozostałe biblioteki zachowują własne licencje — lista z zainstalowanych dystrybucji: [docs/dependency_licenses.json](docs/dependency_licenses.json).
 
-Dataset: BRISC2025, wydanie Kaggle 6, Fateh i współautorzy. Nie jest objęty licencją kodu tego repozytorium. Zachowano dostarczony README datasetu w pakietach jako materiał pochodzenia. MRI nie są redystrybuowane. Status konkretnych warunków wydania i ograniczenia udostępniania wag: [docs/LICENSES_AND_PRIVACY.md](docs/LICENSES_AND_PRIVACY.md).
+Dataset: BRISC2025, wydanie Kaggle 6, Fateh i współautorzy. Kaggle potwierdziło licencję CC BY 4.0 dla wersji 6: https://creativecommons.org/licenses/by/4.0/. Nie jest objęty licencją kodu tego repozytorium. Zachowano dostarczony README datasetu w pakietach jako materiał pochodzenia. MRI nie są redystrybuowane. Status konkretnych warunków wydania i ograniczenia udostępniania wag: [docs/LICENSES_AND_PRIVACY.md](docs/LICENSES_AND_PRIVACY.md).
 
 Cytowanie źródła danych: Fateh i in., *BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification*, Scientific Data 13, 361 (2026), DOI: [10.1038/s41597-026-06753-y](https://doi.org/10.1038/s41597-026-06753-y). Preprint: [arXiv:2506.14318](https://arxiv.org/abs/2506.14318).
 

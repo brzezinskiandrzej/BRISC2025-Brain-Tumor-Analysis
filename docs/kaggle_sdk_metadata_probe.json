@@ -1,0 +1,45 @@
+{
+  "source": "Kaggle SDK dataset_api_client",
+  "requested_dataset": "briscdataset/brisc2025",
+  "queries": [
+    {
+      "method": "get_dataset_metadata",
+      "status": "OK",
+      "available_fields": [
+        "_licenses",
+        "licenses"
+      ],
+      "primitive_values": {
+        "licenses": [
+          {
+            "name": "Attribution 4.0 International (CC BY 4.0)"
+          }
+        ]
+      }
+    },
+    {
+      "method": "get_dataset",
+      "status": "OK",
+      "available_fields": [
+        "_current_version_number",
+        "_license_name",
+        "_versions",
+        "current_version_number",
+        "license_name",
+        "versions"
+      ],
+      "primitive_values": {
+        "current_version_number": 6,
+        "license_name": "Attribution 4.0 International (CC BY 4.0)",
+        "versions": [
+          {
+            "version_number": 6
+          }
+        ]
+      }
+    }
+  ],
+  "sdk_version": "0.1.38",
+  "verified_date": "2026-12-01",
+  "manifest_sha256": "4eaa0c3b88ce1fd246d90382c1dcd1010cc126fff1bd3a4a415159661ca8b605"
+}

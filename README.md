@@ -1,7 +1,7 @@
 # BRISC2025 — analiza guzów mózgu na MRI
 
 <!-- RELEASE_TRANSFER_STATUS -->
-> **Dostępność v1.0.0:** Pakiet Demo jest kompletny i dostępny w Release. Trwa przesyłanie Research — do jego ukończenia wybierz `demo` w Quick Start. Po skompletowaniu plików wydanie otrzyma status stabilny.
+> **Dostępność v1.0.0:** Pakiet Demo jest kompletny i dostępny w Release. Trwa przesyłanie Research — do jego ukończenia wybierz `demo` w Quick Start. Po skompletowaniu plików wydanie otrzyma status stabilny. Pobranie Demo i start modeli/Gradio ze świeżego klonu: [PASS](docs/PUBLISHED_DEMO_VERIFICATION.md).
 <!-- /RELEASE_TRANSFER_STATUS -->
 
 Kompletny projekt badawczy: przygotowanie danych, klasyfikacja, detekcja, segmentacja, optymalizacja, ewaluacja, Explainable AI i lokalny interfejs Gradio. Udostępniamy gotowe modele. **Uruchomienie demonstratora nie wymaga treningu, Optuny, Ablation Study ani pełnej ewaluacji.**

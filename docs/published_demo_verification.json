@@ -1,0 +1,63 @@
+{
+  "device": "cuda",
+  "smoke": "PASS",
+  "xai": {},
+  "smoke_rows": [
+    {
+      "image_id": "brisc2025_test_00055_gl_ax_t1",
+      "label": "glioma",
+      "classification_match": true,
+      "max_probability_difference": 1.3296392259894423e-07,
+      "det_count_saved": 2,
+      "det_count_demo": 2,
+      "det_box_agreement": 0.9997986847102825,
+      "seg_mask_iou": 1.0,
+      "gradcam_checked": true,
+      "seconds": 3.2186988739995286
+    },
+    {
+      "image_id": "brisc2025_test_00373_me_ax_t1",
+      "label": "meningioma",
+      "classification_match": true,
+      "max_probability_difference": 1.3234889800848443e-23,
+      "det_count_saved": 1,
+      "det_count_demo": 1,
+      "det_box_agreement": 0.999919855822444,
+      "seg_mask_iou": 1.0,
+      "gradcam_checked": false,
+      "seconds": 0.028021703998092562
+    },
+    {
+      "image_id": "brisc2025_test_00672_no_sa_t1",
+      "label": "no_tumor",
+      "classification_match": true,
+      "max_probability_difference": 4.445332990599127e-13,
+      "det_count_saved": 0,
+      "det_count_demo": 0,
+      "det_box_agreement": 1.0,
+      "seg_mask_iou": 1.0,
+      "gradcam_checked": false,
+      "seconds": 0.025280314999690745
+    },
+    {
+      "image_id": "brisc2025_test_00940_pi_sa_t1",
+      "label": "pituitary",
+      "classification_match": true,
+      "max_probability_difference": 1.1102230246251565e-16,
+      "det_count_saved": 1,
+      "det_count_demo": 1,
+      "det_box_agreement": 0.9998229148175064,
+      "seg_mask_iou": 1.0,
+      "gradcam_checked": false,
+      "seconds": 0.025786778001929633
+    }
+  ],
+  "gradio_http": "PASS",
+  "repository_private": true,
+  "downloaded_from_published_release": true,
+  "release_prerelease_at_test": true,
+  "release_url": "https://github.com/brzezinskiandrzej/BRISC2025-Brain-Tumor-Analysis/releases/tag/v1.0.0",
+  "dataset_integrity": "PASS",
+  "artifact_sha256": "PASS",
+  "fresh_clone": true
+}

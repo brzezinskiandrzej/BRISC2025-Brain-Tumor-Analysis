@@ -1,0 +1,34 @@
+{
+  "status": "LOCAL_DEMO_RUNNING",
+  "freeze_id": "6122b562cf98b9f4",
+  "stage7_id": "b1a588f73446b99c",
+  "training_performed": false,
+  "full_test_repeated": false,
+  "calibration_changed": false,
+  "primary": {
+    "classification": "resnet50",
+    "detection": "optuna_full",
+    "segmentation": "unetplusplus_last"
+  },
+  "checkpoint_sha256": {
+    "classification": "04a5977d782dc43ac848d3dfed2bb5f0f8c4f75fea990c023e1bb83f5450aa66",
+    "detection": "c203dc612eb8c3c85ffa1f32ff6651544533dac4c7e36c2cca218c04f11d7814",
+    "segmentation": "fb9fece433b614d06b7aa2bda450275e42322e618c9e64fa450e24d72551b299"
+  },
+  "smoke_status": "PASS",
+  "smoke_count": 4,
+  "local_only": true,
+  "clinical_use": false,
+  "versions": {
+    "torch": "2.15.0",
+    "torchvision": "0.29.2",
+    "ultralytics": "8.3.200",
+    "segmentation-models-pytorch": "0.5.0",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95"
+  },
+  "smoke_differences_accepted": false,
+  "ui_launched": true,
+  "local_url": "http://127.0.0.1:7860/",
+  "gradio": "6.5.1"
+}

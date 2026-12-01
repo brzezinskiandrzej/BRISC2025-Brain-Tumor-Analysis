@@ -1,0 +1,77 @@
+{
+  "status": "XAI_ERROR_ANALYSIS_COMPLETE",
+  "freeze_id": "6122b562cf98b9f4",
+  "stage7_id": "b1a588f73446b99c",
+  "training_performed": false,
+  "full_test_repeated": false,
+  "test_used_retrospectively": true,
+  "primary": {
+    "classification": "resnet50",
+    "detection": "optuna_full",
+    "segmentation": "unetplusplus_last"
+  },
+  "config": {
+    "protocol": "stage7_xai_v1",
+    "freeze": "6122b562cf98b9f4",
+    "mode": "STANDARD",
+    "seed": 42,
+    "random_per_class": 3,
+    "targeted_per_group": 4,
+    "grid": 6,
+    "shap_permutations": 12,
+    "lime_samples": 192,
+    "batch": 4,
+    "blur_sigma": 12.0,
+    "top_fraction": 0.1,
+    "low_dice": 0.5,
+    "versions": {
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "ultralytics": "8.3.200",
+      "segmentation-models-pytorch": "0.5.0",
+      "numpy": "2.4.6",
+      "opencv-python": "5.1.0.95",
+      "scikit-learn": "1.6.1"
+    }
+  },
+  "case_count": 39,
+  "random_count": 12,
+  "targeted_count": 27,
+  "map_count": 268,
+  "method_counts": {
+    "cls_gradcam": 39,
+    "cls_gradcampp": 39,
+    "cls_shap": 39,
+    "cls_lime": 39,
+    "seg_gradcam": 36,
+    "seg_occlusion": 36,
+    "det_occlusion": 33,
+    "cls_gradcam_true": 7
+  },
+  "full_classification_errors": 25,
+  "full_classification_binary_errors": 11,
+  "common_cases": 892,
+  "det_no_match": 83,
+  "seg_no_overlap": 14,
+  "classification_fp32_prediction_disagreements": 0,
+  "det_target_counts": {
+    "saved_highest_confidence_box": 28,
+    "GT_conditional_no_detection": 5,
+    "no_target_negative": 3,
+    "no_det_annotation": 3
+  },
+  "seg_target_counts": {
+    "saved_predicted_mask": 29,
+    "valid_field_empty_prediction": 6,
+    "no_seg_annotation": 3,
+    "GT_conditional_empty_prediction": 1
+  },
+  "limitations": [
+    "XAI retrospective, small stratified and purposive sample; no patient IDs",
+    "SHAP is grouped permutation Shapley approximation; LIME uses grid regions and weighted Ridge",
+    "Maps conditional on score/target and perturbation baseline; not clinical evidence",
+    "Ground-truth conditional maps are not independent localization",
+    "FP32 explanations may differ from AMP test predictions",
+    "Dataset license and privacy review remain to be confirmed"
+  ]
+}

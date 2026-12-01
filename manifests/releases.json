@@ -1,0 +1,30 @@
+{
+  "tag": "v1.0.0",
+  "repository": "brzezinskiandrzej/BRISC2025-Brain-Tumor-Analysis",
+  "packages": {
+    "demo": [
+      {
+        "name": "brisc2025-demo-v1.0.0.tar.gz",
+        "size": 485327849,
+        "sha256": "62caea47948ad552396f3cec4d44b5aea331ad2892b813a46b4af78082ff15d8"
+      }
+    ],
+    "research": [
+      {
+        "name": "brisc2025-research-v1.0.0-part01.tar.gz",
+        "size": 1126165844,
+        "sha256": "e3553d798c1367b6ff226b9fd3e8b6ff42c0469507168ce317670d060e753a76"
+      },
+      {
+        "name": "brisc2025-research-v1.0.0-part02.tar.gz",
+        "size": 963722311,
+        "sha256": "f0ea6f89ec6dc78463c68afd82606c0f6b051c04d9f782c66c1fe97933c73824"
+      },
+      {
+        "name": "brisc2025-research-v1.0.0-part03.tar.gz",
+        "size": 873351744,
+        "sha256": "5b9b76d432c3edb8246eb1eff64bae2b5d028633793efbb111f33a4afe3b9035"
+      }
+    ]
+  }
+}

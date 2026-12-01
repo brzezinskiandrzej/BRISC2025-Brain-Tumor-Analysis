@@ -1,0 +1,5 @@
+image_id,label,classification_match,max_probability_difference,det_count_saved,det_count_demo,det_box_agreement,seg_mask_iou,gradcam_checked,seconds
+brisc2025_test_00055_gl_ax_t1,glioma,True,1.3296392259894423e-07,2,2,0.9997986847102825,1.0,True,2.186439759003406
+brisc2025_test_00373_me_ax_t1,meningioma,True,1.3234889800848443e-23,1,1,0.999919855822444,1.0,False,0.03088189900154248
+brisc2025_test_00672_no_sa_t1,no_tumor,True,4.445332990599127e-13,0,0,1.0,1.0,False,0.023909884999739006
+brisc2025_test_00940_pi_sa_t1,pituitary,True,1.1102230246251565e-16,1,1,0.9998229148175064,1.0,False,0.025658798003860284

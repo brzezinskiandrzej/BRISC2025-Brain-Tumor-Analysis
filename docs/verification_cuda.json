@@ -1,0 +1,15 @@
+{
+  "device": "cuda",
+  "smoke": "PASS",
+  "xai": {
+    "Grad-CAM": "PASS",
+    "Grad-CAM++": "PASS",
+    "SHAP (grupowe)": "PASS",
+    "LIME (grupowe)": "PASS",
+    "U-Net++ Grad-CAM": "PASS",
+    "U-Net++ Occlusion": "PASS",
+    "YOLO Occlusion": "PASS"
+  },
+  "export": "PASS",
+  "gradio_http": "PASS"
+}

@@ -1,0 +1,9 @@
+{
+  "demo_extraction_and_sha256": "PASS",
+  "demo_from_release_smoke_and_http": "PASS",
+  "research_extraction_and_sha256": "PASS",
+  "original_content_or_cache_paths_required": false,
+  "final_legal_payload_and_all_aliases_verified": true,
+  "demo_files": 37,
+  "research_files": 1610
+}

@@ -1,0 +1,768 @@
+{
+  "status": "FINAL_TEST_EVALUATION_COMPLETE",
+  "test_evaluated": true,
+  "training_performed": false,
+  "stage5_run": "optimization_a43ff90a8d76e776",
+  "freeze_id": "6122b562cf98b9f4",
+  "primary": {
+    "classification": "resnet50",
+    "detection": "optuna_full",
+    "segmentation": "unetplusplus_last"
+  },
+  "counts": {
+    "classification": 992,
+    "detection": 892,
+    "segmentation": 892
+  },
+  "results": {
+    "classification": {
+      "cnn_baseline": {
+        "accuracy": 0.8316532258064516,
+        "balanced_accuracy": 0.8563438735177865,
+        "macro_precision": 0.8234421000446959,
+        "macro_recall": 0.8563438735177865,
+        "macro_f1": 0.8188045321827663,
+        "weighted_f1": 0.8239953703101806,
+        "macro_specificity": 0.9460136046905643,
+        "roc_auc_ovr_macro": 0.9710183459814749,
+        "binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.8991793669402111,
+          "specificity": 1.0,
+          "roc_auc": 0.9933033643425238,
+          "tp": 767,
+          "tn": 139,
+          "fp": 0,
+          "fn": 86
+        },
+        "per_class": {
+          "glioma": {
+            "precision": 0.9256198347107438,
+            "recall": 0.8853754940711462,
+            "f1": 0.9050505050505051,
+            "specificity": 0.9756427604871448,
+            "support": 253
+          },
+          "meningioma": {
+            "precision": 0.8578947368421053,
+            "recall": 0.5433333333333333,
+            "f1": 0.6653061224489796,
+            "specificity": 0.9609826589595376,
+            "support": 300
+          },
+          "no_tumor": {
+            "precision": 0.6150442477876106,
+            "recall": 1.0,
+            "f1": 0.7616438356164383,
+            "specificity": 0.8980070339976554,
+            "support": 139
+          },
+          "pituitary": {
+            "precision": 0.8952095808383234,
+            "recall": 0.9966666666666667,
+            "f1": 0.943217665615142,
+            "specificity": 0.9494219653179191,
+            "support": 300
+          }
+        },
+        "confusion_matrix": [
+          [
+            224,
+            26,
+            0,
+            3
+          ],
+          [
+            18,
+            163,
+            87,
+            32
+          ],
+          [
+            0,
+            0,
+            139,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            299
+          ]
+        ],
+        "uncalibrated_binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.9003516998827668,
+          "specificity": 1.0,
+          "roc_auc": 0.9933286664923631,
+          "tp": 768,
+          "tn": 139,
+          "fp": 0,
+          "fn": 85
+        },
+        "temperature": 0.8663489331661771,
+        "calibration_before": {
+          "ece": 0.07695752071439194,
+          "brier": 0.26326627383534595,
+          "nll": 0.4879100651194957
+        },
+        "calibration_after": {
+          "ece": 0.08661547350226118,
+          "brier": 0.2695512358395806,
+          "nll": 0.5285445409234338
+        }
+      },
+      "resnet50": {
+        "accuracy": 0.9747983870967742,
+        "balanced_accuracy": 0.9783926218708827,
+        "macro_precision": 0.9689839206437467,
+        "macro_recall": 0.9783926218708827,
+        "macro_f1": 0.9731272031667019,
+        "weighted_f1": 0.9747746630580719,
+        "macro_specificity": 0.9918094460634919,
+        "roc_auc_ovr_macro": 0.9987797175576782,
+        "binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.9871043376318874,
+          "specificity": 1.0,
+          "roc_auc": 0.9998228849511247,
+          "tp": 842,
+          "tn": 139,
+          "fp": 0,
+          "fn": 11
+        },
+        "per_class": {
+          "glioma": {
+            "precision": 0.9959839357429718,
+            "recall": 0.9802371541501976,
+            "f1": 0.9880478087649402,
+            "specificity": 0.9986468200270636,
+            "support": 253
+          },
+          "meningioma": {
+            "precision": 0.9790940766550522,
+            "recall": 0.9366666666666666,
+            "f1": 0.9574105621805792,
+            "specificity": 0.9913294797687862,
+            "support": 300
+          },
+          "no_tumor": {
+            "precision": 0.9205298013245033,
+            "recall": 1.0,
+            "f1": 0.9586206896551724,
+            "specificity": 0.9859320046893317,
+            "support": 139
+          },
+          "pituitary": {
+            "precision": 0.980327868852459,
+            "recall": 0.9966666666666667,
+            "f1": 0.9884297520661157,
+            "specificity": 0.9913294797687862,
+            "support": 300
+          }
+        },
+        "confusion_matrix": [
+          [
+            248,
+            5,
+            0,
+            0
+          ],
+          [
+            1,
+            281,
+            12,
+            6
+          ],
+          [
+            0,
+            0,
+            139,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            299
+          ]
+        ],
+        "uncalibrated_binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.9871043376318874,
+          "specificity": 1.0,
+          "roc_auc": 0.9998228849511247,
+          "tp": 842,
+          "tn": 139,
+          "fp": 0,
+          "fn": 11
+        },
+        "temperature": 1.0,
+        "calibration_before": {
+          "ece": 0.0192036743722872,
+          "brier": 0.0427112394614664,
+          "nll": 0.14817739889079712
+        },
+        "calibration_after": {
+          "ece": 0.0192036743722872,
+          "brier": 0.0427112394614664,
+          "nll": 0.14817739889079712
+        }
+      },
+      "efficientnet_b0": {
+        "accuracy": 0.9586693548387096,
+        "balanced_accuracy": 0.965368906455863,
+        "macro_precision": 0.945310312376082,
+        "macro_recall": 0.965368906455863,
+        "macro_f1": 0.9525744700956587,
+        "weighted_f1": 0.9590928402056303,
+        "macro_specificity": 0.9873254212237919,
+        "roc_auc_ovr_macro": 0.9974788947877402,
+        "binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.9648300117233294,
+          "specificity": 1.0,
+          "roc_auc": 0.999772280651446,
+          "tp": 823,
+          "tn": 139,
+          "fp": 0,
+          "fn": 30
+        },
+        "per_class": {
+          "glioma": {
+            "precision": 0.984251968503937,
+            "recall": 0.9881422924901185,
+            "f1": 0.9861932938856016,
+            "specificity": 0.9945872801082544,
+            "support": 253
+          },
+          "meningioma": {
+            "precision": 0.977859778597786,
+            "recall": 0.8833333333333333,
+            "f1": 0.9281961471103327,
+            "specificity": 0.9913294797687862,
+            "support": 300
+          },
+          "no_tumor": {
+            "precision": 0.8224852071005917,
+            "recall": 1.0,
+            "f1": 0.9025974025974026,
+            "specificity": 0.9648300117233294,
+            "support": 139
+          },
+          "pituitary": {
+            "precision": 0.9966442953020134,
+            "recall": 0.99,
+            "f1": 0.9933110367892977,
+            "specificity": 0.9985549132947977,
+            "support": 300
+          }
+        },
+        "confusion_matrix": [
+          [
+            250,
+            3,
+            0,
+            0
+          ],
+          [
+            4,
+            265,
+            30,
+            1
+          ],
+          [
+            0,
+            0,
+            139,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            297
+          ]
+        ],
+        "uncalibrated_binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.9648300117233294,
+          "specificity": 1.0,
+          "roc_auc": 0.9997638466014995,
+          "tp": 823,
+          "tn": 139,
+          "fp": 0,
+          "fn": 30
+        },
+        "temperature": 1.056962946541533,
+        "calibration_before": {
+          "ece": 0.028984502965500734,
+          "brier": 0.07155520576623121,
+          "nll": 0.20006780741797953
+        },
+        "calibration_after": {
+          "ece": 0.02790419111616585,
+          "brier": 0.07103793716907424,
+          "nll": 0.19167987563683406
+        }
+      },
+      "optuna_full": {
+        "accuracy": 0.9747983870967742,
+        "balanced_accuracy": 0.9787022397891963,
+        "macro_precision": 0.9644596740752142,
+        "macro_recall": 0.9787022397891963,
+        "macro_f1": 0.9703888747981327,
+        "weighted_f1": 0.975031914911367,
+        "macro_specificity": 0.9923097418311899,
+        "roc_auc_ovr_macro": 0.9989997442623697,
+        "binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.977725674091442,
+          "specificity": 1.0,
+          "roc_auc": 0.9999493957003214,
+          "tp": 834,
+          "tn": 139,
+          "fp": 0,
+          "fn": 19
+        },
+        "per_class": {
+          "glioma": {
+            "precision": 0.9920634920634921,
+            "recall": 0.9881422924901185,
+            "f1": 0.9900990099009901,
+            "specificity": 0.9972936400541272,
+            "support": 253
+          },
+          "meningioma": {
+            "precision": 0.9893617021276596,
+            "recall": 0.93,
+            "f1": 0.9587628865979382,
+            "specificity": 0.9956647398843931,
+            "support": 300
+          },
+          "no_tumor": {
+            "precision": 0.879746835443038,
+            "recall": 1.0,
+            "f1": 0.936026936026936,
+            "specificity": 0.977725674091442,
+            "support": 139
+          },
+          "pituitary": {
+            "precision": 0.9966666666666667,
+            "recall": 0.9966666666666667,
+            "f1": 0.9966666666666667,
+            "specificity": 0.9985549132947977,
+            "support": 300
+          }
+        },
+        "confusion_matrix": [
+          [
+            250,
+            2,
+            0,
+            1
+          ],
+          [
+            2,
+            279,
+            19,
+            0
+          ],
+          [
+            0,
+            0,
+            139,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            299
+          ]
+        ],
+        "uncalibrated_binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.977725674091442,
+          "specificity": 1.0,
+          "roc_auc": 0.9999493957003214,
+          "tp": 834,
+          "tn": 139,
+          "fp": 0,
+          "fn": 19
+        },
+        "temperature": 1.2658681702372394,
+        "calibration_before": {
+          "ece": 0.016747038853023206,
+          "brier": 0.04101947220295049,
+          "nll": 0.10874649509428563
+        },
+        "calibration_after": {
+          "ece": 0.014742194439839543,
+          "brier": 0.040023957658397814,
+          "nll": 0.09213359618924753
+        }
+      },
+      "combined_full": {
+        "accuracy": 0.9637096774193549,
+        "balanced_accuracy": 0.9687615283267457,
+        "macro_precision": 0.9550715668211947,
+        "macro_recall": 0.9687615283267457,
+        "macro_f1": 0.9603227512545005,
+        "weighted_f1": 0.9637503689755029,
+        "macro_specificity": 0.9883809651494788,
+        "roc_auc_ovr_macro": 0.9987791798528983,
+        "binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.977725674091442,
+          "specificity": 1.0,
+          "roc_auc": 1.0,
+          "tp": 834,
+          "tn": 139,
+          "fp": 0,
+          "fn": 19
+        },
+        "per_class": {
+          "glioma": {
+            "precision": 0.9959349593495935,
+            "recall": 0.9683794466403162,
+            "f1": 0.9819639278557114,
+            "specificity": 0.9986468200270636,
+            "support": 253
+          },
+          "meningioma": {
+            "precision": 0.9855072463768116,
+            "recall": 0.9066666666666666,
+            "f1": 0.9444444444444444,
+            "specificity": 0.9942196531791907,
+            "support": 300
+          },
+          "no_tumor": {
+            "precision": 0.8742138364779874,
+            "recall": 1.0,
+            "f1": 0.9328859060402684,
+            "specificity": 0.9765533411488863,
+            "support": 139
+          },
+          "pituitary": {
+            "precision": 0.9646302250803859,
+            "recall": 1.0,
+            "f1": 0.9819967266775778,
+            "specificity": 0.9841040462427746,
+            "support": 300
+          }
+        },
+        "confusion_matrix": [
+          [
+            245,
+            4,
+            0,
+            4
+          ],
+          [
+            1,
+            272,
+            20,
+            7
+          ],
+          [
+            0,
+            0,
+            139,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            300
+          ]
+        ],
+        "uncalibrated_binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 0.977725674091442,
+          "specificity": 1.0,
+          "roc_auc": 1.0,
+          "tp": 834,
+          "tn": 139,
+          "fp": 0,
+          "fn": 19
+        },
+        "temperature": 1.0,
+        "calibration_before": {
+          "ece": 0.02863230847631225,
+          "brier": 0.06115966263816188,
+          "nll": 0.166337150553193
+        },
+        "calibration_after": {
+          "ece": 0.02863230847631225,
+          "brier": 0.06115966263816188,
+          "nll": 0.166337150553193
+        }
+      }
+    },
+    "detection": {
+      "yolo11n": {
+        "map50_95": 0.6060990993516904,
+        "map50": 0.8396447650100735,
+        "map75": 0.6610057235051071,
+        "per_class": {
+          "glioma": 0.4748670282652233,
+          "meningioma": 0.7699904408105971,
+          "pituitary": 0.5734398289792503
+        },
+        "sensitivity": 0.9375830013280213,
+        "specificity": 0.9928057553956835,
+        "fp": 1,
+        "fn": 47,
+        "localization_recall": 0.8300248138957816,
+        "fp_per_image": 0.22869955156950672,
+        "class_recall": 0.8200992555831266,
+        "class_precision": 0.7571592210767468,
+        "class_f1": 0.7873734365693865,
+        "tp_boxes": 669,
+        "fp_boxes": 204,
+        "fn_boxes": 137,
+        "threshold": 0.05
+      },
+      "yolo11s": {
+        "map50_95": 0.601557011684371,
+        "map50": 0.8282258478830192,
+        "map75": 0.6405106044151638,
+        "per_class": {
+          "glioma": 0.4447025709498119,
+          "meningioma": 0.7749912742656826,
+          "pituitary": 0.5849771898376186
+        },
+        "sensitivity": 0.9189907038512616,
+        "specificity": 0.9712230215827338,
+        "fp": 4,
+        "fn": 61,
+        "localization_recall": 0.815136476426799,
+        "fp_per_image": 0.2825112107623318,
+        "class_recall": 0.7965260545905707,
+        "class_precision": 0.7062706270627063,
+        "class_f1": 0.7486880466472303,
+        "tp_boxes": 657,
+        "fp_boxes": 252,
+        "fn_boxes": 149,
+        "threshold": 0.01
+      },
+      "optuna_full": {
+        "map50_95": 0.61190644272342,
+        "map50": 0.8442665567592688,
+        "map75": 0.6670348844070558,
+        "per_class": {
+          "glioma": 0.47178359813610304,
+          "meningioma": 0.7903531722126139,
+          "pituitary": 0.5735825578215434
+        },
+        "sensitivity": 0.9681274900398407,
+        "specificity": 0.9640287769784173,
+        "fp": 5,
+        "fn": 24,
+        "localization_recall": 0.8511166253101737,
+        "fp_per_image": 0.3004484304932735,
+        "class_recall": 0.8449131513647643,
+        "class_precision": 0.7138364779874213,
+        "class_f1": 0.7738636363636363,
+        "tp_boxes": 686,
+        "fp_boxes": 268,
+        "fn_boxes": 120,
+        "threshold": 0.025
+      },
+      "combined_full": {
+        "map50_95": 0.6186152846137146,
+        "map50": 0.8645820435247886,
+        "map75": 0.6707005152199618,
+        "per_class": {
+          "glioma": 0.5227653789603537,
+          "meningioma": 0.7693564715133115,
+          "pituitary": 0.5637240033674786
+        },
+        "sensitivity": 0.9694555112881806,
+        "specificity": 0.9784172661870504,
+        "fp": 3,
+        "fn": 23,
+        "localization_recall": 0.847394540942928,
+        "fp_per_image": 0.312780269058296,
+        "class_recall": 0.8399503722084367,
+        "class_precision": 0.7037422037422038,
+        "class_f1": 0.7658371040723982,
+        "tp_boxes": 683,
+        "fp_boxes": 279,
+        "fn_boxes": 123,
+        "threshold": 0.025
+      }
+    },
+    "segmentation": {
+      "unet": {
+        "n_images": 892,
+        "n_positive": 753,
+        "n_negative": 139,
+        "dice_positive": 0.8480458835803963,
+        "iou_positive": 0.7735949887342165,
+        "dice_all": 0.8717248322152897,
+        "iou_all": 0.8088755902655438,
+        "precision_positive": 0.8464516193777784,
+        "recall_positive": 0.8831361830445208,
+        "pixel_precision_micro": 0.8733512582862837,
+        "pixel_recall_micro": 0.8590531546184792,
+        "pixel_specificity_micro": 0.9983566035889507,
+        "positive_empty_predictions": 4,
+        "positive_no_overlap": 19,
+        "image_sensitivity_any_mask": 0.9946879150066401,
+        "image_sensitivity_overlap": 0.9747675962815405,
+        "negative_false_masks": 0,
+        "image_specificity": 1.0,
+        "negative_mean_fp_pixels": 0.0,
+        "hd95_mean_px": 8.488972252789253,
+        "hd95_median_px": 3.605551275463989,
+        "hd95_n_defined": 749,
+        "threshold": 0.2,
+        "min_area": 50
+      },
+      "unetplusplus": {
+        "n_images": 892,
+        "n_positive": 753,
+        "n_negative": 139,
+        "dice_positive": 0.8543904797059217,
+        "iou_positive": 0.7829421999936897,
+        "dice_all": 0.8737175237876224,
+        "iou_all": 0.8134030006673187,
+        "precision_positive": 0.8532628740408092,
+        "recall_positive": 0.8845469327622059,
+        "pixel_precision_micro": 0.880893710728446,
+        "pixel_recall_micro": 0.8745260386421385,
+        "pixel_specificity_micro": 0.9984401088348238,
+        "positive_empty_predictions": 9,
+        "positive_no_overlap": 21,
+        "image_sensitivity_any_mask": 0.9880478087649402,
+        "image_sensitivity_overlap": 0.9721115537848606,
+        "negative_false_masks": 3,
+        "image_specificity": 0.9784172661870504,
+        "negative_mean_fp_pixels": 5.654676258992806,
+        "hd95_mean_px": 7.2767302151109785,
+        "hd95_median_px": 3.0608541225631427,
+        "hd95_n_defined": 744,
+        "threshold": 0.4,
+        "min_area": 100
+      },
+      "unet_last": {
+        "n_images": 892,
+        "n_positive": 753,
+        "n_negative": 139,
+        "dice_positive": 0.8470885491640866,
+        "iou_positive": 0.7724567017385168,
+        "dice_all": 0.8709166788347054,
+        "iou_all": 0.8079146820729856,
+        "precision_positive": 0.8461806186068482,
+        "recall_positive": 0.8815929577758078,
+        "pixel_precision_micro": 0.8761122094230671,
+        "pixel_recall_micro": 0.853556122542824,
+        "pixel_specificity_micro": 0.9984077501187497,
+        "positive_empty_predictions": 4,
+        "positive_no_overlap": 20,
+        "image_sensitivity_any_mask": 0.9946879150066401,
+        "image_sensitivity_overlap": 0.9734395750332006,
+        "negative_false_masks": 0,
+        "image_specificity": 1.0,
+        "negative_mean_fp_pixels": 0.0,
+        "hd95_mean_px": 8.424739432506154,
+        "hd95_median_px": 3.605551275463989,
+        "hd95_n_defined": 749,
+        "threshold": 0.2,
+        "min_area": 50
+      },
+      "unetplusplus_last": {
+        "n_images": 892,
+        "n_positive": 753,
+        "n_negative": 139,
+        "dice_positive": 0.8570320194557383,
+        "iou_positive": 0.7834968327327724,
+        "dice_all": 0.8781895859306851,
+        "iou_all": 0.8161133576768806,
+        "precision_positive": 0.8597008766192631,
+        "recall_positive": 0.8854440433820937,
+        "pixel_precision_micro": 0.883499784581975,
+        "pixel_recall_micro": 0.8648405413998512,
+        "pixel_specificity_micro": 0.9984955883474929,
+        "positive_empty_predictions": 3,
+        "positive_no_overlap": 14,
+        "image_sensitivity_any_mask": 0.9960159362549801,
+        "image_sensitivity_overlap": 0.9814077025232404,
+        "negative_false_masks": 1,
+        "image_specificity": 0.9928057553956835,
+        "negative_mean_fp_pixels": 0.38848920863309355,
+        "hd95_mean_px": 8.108576963191206,
+        "hd95_median_px": 3.0730249470757713,
+        "hd95_n_defined": 750,
+        "threshold": 0.3,
+        "min_area": 20
+      },
+      "optuna_full": {
+        "n_images": 892,
+        "n_positive": 753,
+        "n_negative": 139,
+        "dice_positive": 0.8555845034877594,
+        "iou_positive": 0.7780560596487767,
+        "dice_all": 0.8780887120249807,
+        "iou_all": 0.8126414942999203,
+        "precision_positive": 0.8467500848303385,
+        "recall_positive": 0.8970102152653178,
+        "pixel_precision_micro": 0.8692698043976126,
+        "pixel_recall_micro": 0.8711941855484814,
+        "pixel_specificity_micro": 0.998271590465039,
+        "positive_empty_predictions": 1,
+        "positive_no_overlap": 9,
+        "image_sensitivity_any_mask": 0.99867197875166,
+        "image_sensitivity_overlap": 0.9880478087649402,
+        "negative_false_masks": 0,
+        "image_specificity": 1.0,
+        "negative_mean_fp_pixels": 0.0,
+        "hd95_mean_px": 8.218230039266588,
+        "hd95_median_px": 3.605551275463989,
+        "hd95_n_defined": 752,
+        "threshold": 0.8,
+        "min_area": 50
+      },
+      "combined_full": {
+        "n_images": 892,
+        "n_positive": 753,
+        "n_negative": 139,
+        "dice_positive": 0.8555845034877594,
+        "iou_positive": 0.7780560596487767,
+        "dice_all": 0.8780887120249807,
+        "iou_all": 0.8126414942999203,
+        "precision_positive": 0.8467500848303385,
+        "recall_positive": 0.8970102152653178,
+        "pixel_precision_micro": 0.8692698043976126,
+        "pixel_recall_micro": 0.8711941855484814,
+        "pixel_specificity_micro": 0.998271590465039,
+        "positive_empty_predictions": 1,
+        "positive_no_overlap": 9,
+        "image_sensitivity_any_mask": 0.99867197875166,
+        "image_sensitivity_overlap": 0.9880478087649402,
+        "negative_false_masks": 0,
+        "image_specificity": 1.0,
+        "negative_mean_fp_pixels": 0.0,
+        "hd95_mean_px": 8.218230039266588,
+        "hd95_median_px": 3.605551275463989,
+        "hd95_n_defined": 752,
+        "threshold": 0.8,
+        "min_area": 50
+      }
+    }
+  },
+  "calibration_rule": "retain old T iff 0.5<=T<=5 and validation eval NLL improves",
+  "limitations": [
+    "Brak identyfikatorów pacjentów; podział grup podobnych obrazów nie gwarantuje rozłączności pacjentów.",
+    "Test z tego samego datasetu; brak walidacji zewnętrznej i klinicznej.",
+    "Wykrywanie i segmentacja wykluczają obrazy z konfliktami masek; klasyfikacja ma większy test.",
+    "No_tumor oznacza etykietę datasetu, nie rozpoznanie zdrowia.",
+    "HD95 w pikselach, nie w mm; zdefiniowany tylko dla niepustej predykcji i maski.",
+    "Kalibracja odrzucona lub zachowana na podstawie walidacji; test nie służy zmianie parametrów.",
+    "Licencja konkretnego wydania i przegląd potencjalnie identyfikujących danych wymagają potwierdzenia."
+  ]
+}

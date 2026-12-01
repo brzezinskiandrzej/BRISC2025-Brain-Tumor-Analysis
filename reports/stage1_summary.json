@@ -1,0 +1,250 @@
+{
+  "seed": 42,
+  "dataset_handle": "briscdataset/brisc2025",
+  "device": "cuda",
+  "versions": {
+    "torch": "2.15.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "opencv-python": "5.1.0.95",
+    "scipy": "1.16.3",
+    "scikit-image": "0.25.2",
+    "scikit-learn": "1.6.1",
+    "pillow": "11.3.0",
+    "kagglehub": "1.0.3"
+  },
+  "warnings": [
+    "Wykryto potencjalnie identyfikujące pola EXIF; nie wypisujemy zawartości. YOLO otrzyma pliki bez metadanych.",
+    "Wykryto orientację EXIF inną niż 1; używana jest geometria zdekodowanych pikseli, sprawdź overlay.",
+    "Niepotwierdzone pary train/test objęto konserwatywnym grupowaniem; nie są dowodem identyczności.",
+    "Różne maski dla identycznych obrazów; wyłączono te grupy z detekcji/segmentacji do przeglądu.",
+    "Eksport YOLO wyłączony; przygotowanie detekcji nie jest ukończone."
+  ],
+  "license_status": "Do potwierdzenia na karcie konkretnego wydania Kaggle",
+  "import": {
+    "classification": 6000,
+    "segmentation_pairs": 4793,
+    "orphan_seg_ids": 0,
+    "metadata_mismatch": 0,
+    "pairing": [
+      {
+        "split": "train",
+        "seg_images": 3933,
+        "masks": 3933,
+        "unpaired_images": 0,
+        "orphan_masks": 0
+      },
+      {
+        "split": "test",
+        "seg_images": 860,
+        "masks": 860,
+        "unpaired_images": 0,
+        "orphan_masks": 0
+      }
+    ]
+  },
+  "manifest": {
+    "present": true,
+    "files_scanned": 15586,
+    "checked": 15586,
+    "missing_in_manifest": 0,
+    "checksum_mismatches": 0,
+    "manifest_only": 0,
+    "manifest_sha256": "4eaa0c3b88ce1fd246d90382c1dcd1010cc126fff1bd3a4a415159661ca8b605",
+    "sidecar_ok": true
+  },
+  "image_quality": {
+    "unreadable_or_constant": 0,
+    "exif_present": 683,
+    "potentially_sensitive_exif": 683,
+    "nonstandard_orientation": 672
+  },
+  "mask_quality": {
+    "positive_pairs_ok": 4793,
+    "negative_empty_masks": 1207,
+    "issues": {},
+    "positive_masks_lost_at_resize": 0,
+    "exact_groups_with_different_masks": 109
+  },
+  "duplicate_audit": {
+    "exact_cross_split_groups": 98,
+    "candidate_pairs_compared": 29878,
+    "confirmed_near_pairs": 47,
+    "confirmed_cross_pairs": 23,
+    "review_cross_pairs": 13,
+    "phash_radius": 8,
+    "dhash_radius": 6,
+    "ssim_confirm": 0.92,
+    "ssim_review": 0.85,
+    "group_policy": "all_candidates_ssim_ge_review",
+    "grouped_review_only_pairs": 37,
+    "active_cross_subset_review_pairs": 0
+  },
+  "split": {
+    "excluded": 155,
+    "exclusions": {
+      "similarity_group_contains_official_test": 115,
+      "redundant_exact_duplicate": 40
+    },
+    "class_counts": {
+      "test": {
+        "glioma": 253,
+        "meningioma": 300,
+        "no_tumor": 139,
+        "pituitary": 300
+      },
+      "train": {
+        "glioma": 975,
+        "meningioma": 1033,
+        "no_tumor": 889,
+        "pituitary": 1227
+      },
+      "val": {
+        "glioma": 165,
+        "meningioma": 182,
+        "no_tumor": 169,
+        "pituitary": 213
+      }
+    },
+    "original_test_retained": 992,
+    "validation_fraction": 0.1502163610138059,
+    "cross_subset_groups": 0
+  },
+  "visual_privacy_review": "do ręcznej weryfikacji",
+  "eda": {
+    "pca_explained_variance_ratio": [
+      0.4329828031908065,
+      0.2762259989733352
+    ],
+    "features": [
+      "width",
+      "height",
+      "aspect_ratio",
+      "mean_intensity",
+      "median_intensity",
+      "std_intensity",
+      "foreground_mean",
+      "contrast",
+      "entropy",
+      "edge_density",
+      "zero_fraction"
+    ],
+    "outlier_images": 680
+  },
+  "preprocessing": {
+    "img_size": 256,
+    "clahe": false,
+    "normalization": "imagenet",
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "mri_stats": {
+      "False": [
+        [
+          0.16527133379468412,
+          0.16527133379468412,
+          0.16527133379468412
+        ],
+        [
+          0.1803024354143323,
+          0.1803024354143323,
+          0.1803024354143323
+        ]
+      ],
+      "True": [
+        [
+          0.24740050348449572,
+          0.24740050348449572,
+          0.24740050348449572
+        ],
+        [
+          0.24318035975019375,
+          0.24318035975019375,
+          0.24318035975019375
+        ]
+      ]
+    },
+    "augmentation": true,
+    "horizontal_flip": false,
+    "included_masks_lost_at_resize": 0
+  },
+  "task_counts": {
+    "classification": {
+      "test": {
+        "glioma": 253,
+        "meningioma": 300,
+        "no_tumor": 139,
+        "pituitary": 300
+      },
+      "train": {
+        "glioma": 975,
+        "meningioma": 1033,
+        "no_tumor": 889,
+        "pituitary": 1227
+      },
+      "val": {
+        "glioma": 165,
+        "meningioma": 182,
+        "no_tumor": 169,
+        "pituitary": 213
+      }
+    },
+    "segmentation": {
+      "test": {
+        "glioma": 253,
+        "meningioma": 205,
+        "no_tumor": 139,
+        "pituitary": 295
+      },
+      "train": {
+        "glioma": 975,
+        "meningioma": 1031,
+        "no_tumor": 889,
+        "pituitary": 1220
+      },
+      "val": {
+        "glioma": 165,
+        "meningioma": 182,
+        "no_tumor": 169,
+        "pituitary": 213
+      }
+    },
+    "detection": {
+      "test": {
+        "glioma": 253,
+        "meningioma": 205,
+        "no_tumor": 139,
+        "pituitary": 295
+      },
+      "train": {
+        "glioma": 975,
+        "meningioma": 1031,
+        "no_tumor": 889,
+        "pituitary": 1220
+      },
+      "val": {
+        "glioma": 165,
+        "meningioma": 182,
+        "no_tumor": 169,
+        "pituitary": 213
+      }
+    }
+  },
+  "yolo": {},
+  "sanity_checks": "passed",
+  "split_fingerprint": "7399cf02394605c8a9c9dbc3ce316ff896c24a811b983ea52a18269def8f4118",
+  "stage1_status": "YOLO_EXPORT_PENDING",
+  "remaining_review": [
+    "Weryfikacja warunków licencji konkretnego wydania",
+    "Przegląd obrazów pod kątem danych identyfikujących/artefaktów",
+    "Przegląd kandydatów podobieństwa, zwłaszcza między train i test, oraz problemów masek",
+    "Brak identyfikatorów pacjenta — brak gwarancji rozłączności pacjentów"
+  ]
+}

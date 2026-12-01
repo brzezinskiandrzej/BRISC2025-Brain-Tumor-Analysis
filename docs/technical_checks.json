@@ -1,0 +1,33 @@
+{
+  "historical_code_cells_inactive": 87,
+  "runtime_has_no_original_absolute_paths": true,
+  "missing_project_error": "PASS",
+  "notebook_run_all_without_training": "PASS",
+  "historical_stage8_smoke_comparison": {
+    "brisc2025_test_00055_gl_ax_t1": {
+      "classification_match": "True",
+      "max_probability_difference": "1.3296392259894423e-07",
+      "det_box_agreement": "0.9997986847102825",
+      "seg_mask_iou": "1.0"
+    },
+    "brisc2025_test_00373_me_ax_t1": {
+      "classification_match": "True",
+      "max_probability_difference": "1.3234889800848443e-23",
+      "det_box_agreement": "0.999919855822444",
+      "seg_mask_iou": "1.0"
+    },
+    "brisc2025_test_00672_no_sa_t1": {
+      "classification_match": "True",
+      "max_probability_difference": "4.445332990599127e-13",
+      "det_box_agreement": "1.0",
+      "seg_mask_iou": "1.0"
+    },
+    "brisc2025_test_00940_pi_sa_t1": {
+      "classification_match": "True",
+      "max_probability_difference": "1.1102230246251565e-16",
+      "det_box_agreement": "0.9998229148175064",
+      "seg_mask_iou": "1.0"
+    }
+  },
+  "historical_stage8_smoke_agreement": "PASS"
+}

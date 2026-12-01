@@ -1,0 +1,26 @@
+{
+  "credential_pattern_scan_files": 1473,
+  "credential_findings_paths": [],
+  "raw_mri_in_release": false,
+  "notebook_embedded_images": "aggregate plots only",
+  "npz_keys": {
+    "image_id": 6,
+    "packed": 6,
+    "shape": 6,
+    "bitorder": 6,
+    "cls_gradcam": 39,
+    "cls_gradcampp": 39,
+    "cls_shap": 39,
+    "cls_lime": 39,
+    "seg_gradcam": 36,
+    "seg_occlusion": 36,
+    "det_occlusion": 33,
+    "cls_gradcam_true": 7
+  },
+  "limitations": [
+    "Pattern scan is not proof of absence of all secrets.",
+    "683 potentially sensitive EXIF records in original dataset; original EXIF values were not read.",
+    "No claim of complete dataset anonymization."
+  ],
+  "originals_modified": false
+}

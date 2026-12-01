@@ -1,0 +1,543 @@
+{
+  "status": "OPTIMIZATION_VALIDATION_COMPLETE",
+  "test_evaluated": false,
+  "config": {
+    "protocol": "stage5_v1",
+    "mode": "FULL",
+    "split": "7399cf02394605c8a9c9dbc3ce316ff896c24a811b983ea52a18269def8f4118",
+    "masks": "608de3a75ba23789ab17ab3bb6c89493845148246a4f9d242bda30d722af77c8",
+    "manifest": "4eaa0c3b88ce1fd246d90382c1dcd1010cc126fff1bd3a4a415159661ca8b605",
+    "trials": 20,
+    "short_epochs": 20,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "switches": {
+      "optuna": true,
+      "ablation": true,
+      "multi_seed": true,
+      "thresholds": true,
+      "calibration": true
+    },
+    "versions": {
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "numpy": "2.4.6",
+      "scikit-learn": "1.6.1",
+      "segmentation-models-pytorch": "0.5.0",
+      "ultralytics": "8.3.200",
+      "optuna": "4.5.0"
+    },
+    "opencv": "5.1.0"
+  },
+  "selected": {
+    "classification": {
+      "candidate": "resnet50",
+      "config": {
+        "task": "classification",
+        "model": "resnet50",
+        "seed": 42,
+        "epochs": 25,
+        "size": 256,
+        "batch": 16,
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "normalization": "imagenet",
+        "clahe": false,
+        "aug": "base",
+        "loss": "default",
+        "head_multiplier": 10.0,
+        "patience": 6
+      },
+      "score": 0.996017279567283,
+      "metrics": {
+        "loss": 0.06378842332235579,
+        "accuracy": 0.9958847736625515,
+        "balanced_accuracy": 0.9961374306444729,
+        "macro_precision": 0.995945945945946,
+        "macro_recall": 0.9961374306444729,
+        "macro_f1": 0.996017279567283,
+        "weighted_f1": 0.995893038192607,
+        "macro_specificity": 0.9986288848263254,
+        "roc_auc_ovr_macro": 0.9984208250559219,
+        "binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "roc_auc": 1.0,
+          "tp": 560,
+          "tn": 169,
+          "fp": 0,
+          "fn": 0
+        },
+        "per_class": {
+          "glioma": {
+            "precision": 1.0,
+            "recall": 0.9939393939393939,
+            "f1": 0.9969604863221885,
+            "specificity": 1.0,
+            "support": 165
+          },
+          "meningioma": {
+            "precision": 0.9837837837837838,
+            "recall": 1.0,
+            "f1": 0.9918256130790191,
+            "specificity": 0.9945155393053017,
+            "support": 182
+          },
+          "no_tumor": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "specificity": 1.0,
+            "support": 169
+          },
+          "pituitary": {
+            "precision": 1.0,
+            "recall": 0.9906103286384976,
+            "f1": 0.9952830188679245,
+            "specificity": 1.0,
+            "support": 213
+          }
+        },
+        "confusion_matrix": [
+          [
+            164,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            182,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            169,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            211
+          ]
+        ]
+      },
+      "sha256": "04a5977d782dc43ac848d3dfed2bb5f0f8c4f75fea990c023e1bb83f5450aa66",
+      "best_epoch": 14,
+      "epochs_completed": 20,
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/classification/restored_baseline/93b739953af5fcef/best.pt",
+      "source": "retrained_missing_baseline",
+      "evaluation": {
+        "accuracy": 0.9958847736625515,
+        "balanced_accuracy": 0.9961374306444729,
+        "macro_precision": 0.995945945945946,
+        "macro_recall": 0.9961374306444729,
+        "macro_f1": 0.996017279567283,
+        "weighted_f1": 0.995893038192607,
+        "macro_specificity": 0.9986288848263254,
+        "roc_auc_ovr_macro": 0.998455981855247,
+        "binary_tumor": {
+          "threshold": 0.5,
+          "sensitivity": 1.0,
+          "specificity": 1.0,
+          "roc_auc": 1.0,
+          "tp": 560,
+          "tn": 169,
+          "fp": 0,
+          "fn": 0
+        },
+        "per_class": {
+          "glioma": {
+            "precision": 1.0,
+            "recall": 0.9939393939393939,
+            "f1": 0.9969604863221885,
+            "specificity": 1.0,
+            "support": 165
+          },
+          "meningioma": {
+            "precision": 0.9837837837837838,
+            "recall": 1.0,
+            "f1": 0.9918256130790191,
+            "specificity": 0.9945155393053017,
+            "support": 182
+          },
+          "no_tumor": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "specificity": 1.0,
+            "support": 169
+          },
+          "pituitary": {
+            "precision": 1.0,
+            "recall": 0.9906103286384976,
+            "f1": 0.9952830188679245,
+            "specificity": 1.0,
+            "support": 213
+          }
+        },
+        "confusion_matrix": [
+          [
+            164,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            182,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            169,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            211
+          ]
+        ],
+        "temperature": 0.01831570417971405,
+        "calibration_before": {
+          "ece": 0.010838053893040787,
+          "brier": 0.018808859413481337,
+          "nll": 0.12540535503185415
+        },
+        "calibration_after": {
+          "ece": 0.008183891067177207,
+          "brier": 0.01648595426676869,
+          "nll": 6.623833874268435
+        },
+        "n_calibration_fit": 365,
+        "n_calibration_eval": 364,
+        "score": 0.996017279567283
+      }
+    },
+    "detection": {
+      "candidate": "optuna_full",
+      "config": {
+        "task": "detection",
+        "model": "yolo11n",
+        "seed": 42,
+        "epochs": 100,
+        "size": 640,
+        "batch": 8,
+        "lr": 0.00029879503847036717,
+        "wd": 3.177200467741364e-05,
+        "normalization": "imagenet",
+        "clahe": false,
+        "aug": "base",
+        "loss": "default",
+        "head_multiplier": 10.0,
+        "patience": 15
+      },
+      "score": 0.6155973583674627,
+      "metrics": {
+        "map50_95": 0.6155973583674627,
+        "map50": 0.862238670863908,
+        "map75": 0.6793845184961746,
+        "per_class": {
+          "glioma": 0.4647256760038262,
+          "meningioma": 0.7565021207634028,
+          "pituitary": 0.6255642783351589
+        }
+      },
+      "sha256": "c203dc612eb8c3c85ffa1f32ff6651544533dac4c7e36c2cca218c04f11d7814",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/detection/final/1341ca5c947dff9b/fit/weights/best.pt",
+      "epochs_completed": 73,
+      "source": "optuna_full",
+      "evaluation": {
+        "map50_95": 0.6155973583674627,
+        "map50": 0.862238670863908,
+        "map75": 0.6793845184961746,
+        "per_class": {
+          "glioma": 0.4647256760038262,
+          "meningioma": 0.7565021207634028,
+          "pituitary": 0.6255642783351589
+        },
+        "score": 0.6155973583674627,
+        "operating_point": {
+          "threshold": 0.025,
+          "sensitivity": 0.9696428571428571,
+          "specificity": 0.9585798816568047,
+          "fp": 7,
+          "fn": 17,
+          "localization_recall": 0.8917525773195877,
+          "fp_per_image": 0.24417009602194786,
+          "class_recall": 0.8831615120274914,
+          "class_precision": 0.7374461979913917,
+          "class_f1": 0.8037529319781079
+        },
+        "baseline_threshold": {
+          "threshold": 0.25,
+          "sensitivity": 0.9321428571428572,
+          "specificity": 0.9881656804733728,
+          "fp": 2,
+          "fn": 38,
+          "localization_recall": 0.852233676975945,
+          "fp_per_image": 0.13443072702331962,
+          "class_recall": 0.8419243986254296,
+          "class_precision": 0.8249158249158249,
+          "class_f1": 0.8333333333333334
+        }
+      }
+    },
+    "segmentation": {
+      "candidate": "unetplusplus_last",
+      "config": {
+        "task": "segmentation",
+        "model": "unetplusplus",
+        "seed": 42,
+        "epochs": 60,
+        "size": 256,
+        "batch": 8,
+        "lr": 0.0001,
+        "wd": 0.0001,
+        "normalization": "imagenet",
+        "clahe": false,
+        "aug": "base",
+        "loss": "bce_dice",
+        "head_multiplier": 10.0,
+        "patience": 10
+      },
+      "weight": "/content/drive/MyDrive/BRISC2025_results/segmentation_d18b7c9639b5e3b9/unetplusplus/last.pt",
+      "sha256": "fb9fece433b614d06b7aa2bda450275e42322e618c9e64fa450e24d72551b299",
+      "source": "last_checkpoint",
+      "epoch": 38,
+      "evaluation": {
+        "score": 0.8681888261626571,
+        "operating_point": {
+          "threshold": 0.3,
+          "min_area": 20,
+          "sensitivity": 0.9946428571428572,
+          "specificity": 0.9822485207100592,
+          "fp": 3,
+          "fn": 3,
+          "dice_positive": 0.8687852490219116,
+          "overlap_sensitivity": 0.9875,
+          "iou_positive": 0.7988214984406381
+        },
+        "baseline_threshold": {
+          "threshold": 0.5,
+          "min_area": 0,
+          "sensitivity": 0.9946428571428572,
+          "specificity": 0.9704142011834319,
+          "fp": 5,
+          "fn": 3,
+          "dice_positive": 0.8681888261626571,
+          "overlap_sensitivity": 0.9892857142857143,
+          "iou_positive": 0.7982974148505656
+        }
+      }
+    }
+  },
+  "optuna_best": {
+    "classification": {
+      "lr": 0.00047824984361522676,
+      "wd": 1.000545396320591e-05,
+      "head_multiplier": 3.0
+    },
+    "detection": {
+      "lr": 0.00029879503847036717,
+      "wd": 3.177200467741364e-05
+    },
+    "segmentation": {
+      "lr": 9.78410912192371e-05,
+      "wd": 1.2294715706336674e-05,
+      "loss": "tversky"
+    }
+  },
+  "combined_params": {
+    "classification": {
+      "lr": 0.00047824984361522676,
+      "wd": 1.000545396320591e-05,
+      "head_multiplier": 3.0,
+      "clahe": true,
+      "aug": "extended"
+    },
+    "detection": {
+      "lr": 0.00029879503847036717,
+      "wd": 3.177200467741364e-05,
+      "aug": "none",
+      "size": 768
+    },
+    "segmentation": {
+      "lr": 9.78410912192371e-05,
+      "wd": 1.2294715706336674e-05,
+      "loss": "tversky"
+    }
+  },
+  "seed_results": [
+    {
+      "task": "classification",
+      "seed": 42,
+      "score": 0.996017279567283,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/classification/repeat_seeds/93b739953af5fcef/best.pt"
+    },
+    {
+      "task": "classification",
+      "seed": 43,
+      "score": 0.996017279567283,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/classification/repeat_seeds/4faad3c676733134/best.pt"
+    },
+    {
+      "task": "classification",
+      "seed": 44,
+      "score": 0.9904203816138937,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/classification/repeat_seeds/4cc2c8da8861ea42/best.pt"
+    },
+    {
+      "task": "detection",
+      "seed": 42,
+      "score": 0.6155973583674627,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/detection/final/1341ca5c947dff9b/fit/weights/best.pt"
+    },
+    {
+      "task": "detection",
+      "seed": 43,
+      "score": 0.595295146673524,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/detection/repeat_seeds/e3e3247c81d9538a/fit/weights/best.pt"
+    },
+    {
+      "task": "detection",
+      "seed": 44,
+      "score": 0.6139953872733107,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/detection/repeat_seeds/78fcea68acf1a767/fit/weights/best.pt"
+    },
+    {
+      "task": "segmentation",
+      "seed": 42,
+      "score": 0.8669545781962129,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/segmentation/repeat_seeds/73669d9c1f88ff60/last.pt"
+    },
+    {
+      "task": "segmentation",
+      "seed": 43,
+      "score": 0.8668924354592576,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/segmentation/repeat_seeds/76cc7f2a445a3ed8/last.pt"
+    },
+    {
+      "task": "segmentation",
+      "seed": 44,
+      "score": 0.8598761767048462,
+      "source": "matched_training_protocol",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/segmentation/repeat_seeds/cc8f10da681ca717/last.pt"
+    }
+  ],
+  "bootstrap": [
+    {
+      "task": "classification",
+      "baseline": "efficientnet_b0",
+      "selected": "resnet50",
+      "metric": "accuracy",
+      "n_images": 729,
+      "n_groups": 726,
+      "delta": 0.0027434842249657062,
+      "ci_low": 0.0,
+      "ci_high": 0.006868131868131868
+    },
+    {
+      "task": "detection",
+      "baseline": "yolo11n",
+      "selected": "optuna_full",
+      "metric": "mean_positive_image_localization_recall",
+      "n_images": 560,
+      "n_groups": 557,
+      "delta": 0.03958333333333334,
+      "ci_low": 0.015773809523809523,
+      "ci_high": 0.06451612903225806
+    },
+    {
+      "task": "segmentation",
+      "baseline": "unet",
+      "selected": "unetplusplus_last",
+      "metric": "positive_dice",
+      "n_images": 560,
+      "n_groups": 557,
+      "delta": 0.0014721996166904016,
+      "ci_low": -0.006992819827489631,
+      "ci_high": 0.009765235027282548
+    }
+  ],
+  "baseline_inventory": [
+    {
+      "task": "classification",
+      "model": "cnn_baseline",
+      "source": "retrained_missing_baseline",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/classification/restored_baseline/11f2661086edac3e/best.pt",
+      "sha256": "1273236b76232f7750c0c4e04893cc272f9ff7c8a5e831c35d767ef738b99025"
+    },
+    {
+      "task": "classification",
+      "model": "resnet50",
+      "source": "retrained_missing_baseline",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/classification/restored_baseline/93b739953af5fcef/best.pt",
+      "sha256": "04a5977d782dc43ac848d3dfed2bb5f0f8c4f75fea990c023e1bb83f5450aa66"
+    },
+    {
+      "task": "classification",
+      "model": "efficientnet_b0",
+      "source": "retrained_missing_baseline",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/optimization_a43ff90a8d76e776/experiments/classification/restored_baseline/c03780e9fdeacab5/best.pt",
+      "sha256": "0eeef34bf57e1b25b172d99efdd906bdaa15f6685bf7241ae4f3568758c21a24"
+    },
+    {
+      "task": "detection",
+      "model": "yolo11n",
+      "source": "original_checkpoint",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/detection_62e362ece20b1bf2/yolo11n/weights/best.pt",
+      "sha256": "6c72846cbbf0e057fafde0350e3db237a4be5f6d11ffe8694669682c7fcf630c"
+    },
+    {
+      "task": "detection",
+      "model": "yolo11s",
+      "source": "original_checkpoint",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/detection_62e362ece20b1bf2/yolo11s/weights/best.pt",
+      "sha256": "a96594f5a5e69a2b70b3a6965150daf2a184a49015b0a2e113d401c3b444cd04"
+    },
+    {
+      "task": "segmentation",
+      "model": "unet",
+      "source": "original_checkpoint",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/segmentation_d18b7c9639b5e3b9/unet/best.pt",
+      "sha256": "99174c79103554c867273d6a97ed04b8bfe2cbafa426d100b9673bb9b1939b5d"
+    },
+    {
+      "task": "segmentation",
+      "model": "unetplusplus",
+      "source": "original_checkpoint",
+      "weight": "/content/drive/MyDrive/BRISC2025_results/segmentation_d18b7c9639b5e3b9/unetplusplus/best.pt",
+      "sha256": "588fbece6c46f5b1bccd24a351bedb49c71a25c579abdc0aa9e7440d69866508"
+    }
+  ],
+  "limitations": [
+    "Brak identyfikatorów pacjentów; bootstrap po dostępnych grupach podobieństwa.",
+    "Wielokrotne użycie validation; nie jest niezależną oceną generalizacji.",
+    "Próg swoistości 95% to założenie badawcze, nie kliniczny standard.",
+    "Optuna i ablation korzystają ze skróconego budżetu; zwycięzcy są trenowani pełnym budżetem.",
+    "Wyniki różnych seedów nie są niezależnymi podziałami.",
+    "YOLO: wewnętrzne augmentacje Albumentations wyłączone w nowych treningach.",
+    "Przy odtworzeniu brakujących wag powstaje nowy baseline.",
+    "Przy większej rozdzielczości segmentacji ocena na siatce 256 px."
+  ]
+}

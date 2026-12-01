@@ -108,5 +108,55 @@
     "file": "reports/smoke_test_historical.csv",
     "artifact": "assets/results/demo_6122b562cf98b9f4/smoke_test.csv",
     "sha256": "09667659e86fae6762faac8185383871e082c4397d0a213f5e0554f7759010ca"
+  },
+  {
+    "file": "reports/figures/cnn_baseline_confusion.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/cnn_baseline/confusion.png",
+    "sha256": "0b3f6accb6bda1d2ccc3bcb36afd0bbd2aac5ea2e01455f2cbf0885f3e14e86d"
+  },
+  {
+    "file": "reports/figures/cnn_baseline_roc.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/cnn_baseline/roc.png",
+    "sha256": "d09bed447e9f7041bbfecc245e269eb1edb015f7c4a16989cfc846512f5a46b5"
+  },
+  {
+    "file": "reports/figures/combined_full_confusion.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/combined_full/confusion.png",
+    "sha256": "fbfc0ae3c7b6e74a1bd6dd0bf409566d170a49da1265024c7cbd6bd7336743a1"
+  },
+  {
+    "file": "reports/figures/combined_full_roc.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/combined_full/roc.png",
+    "sha256": "5a7661008d9a3d10ec14769b81de3f15b25f02bbc8d2575c15ca36f1e4c7ddc1"
+  },
+  {
+    "file": "reports/figures/efficientnet_b0_confusion.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/efficientnet_b0/confusion.png",
+    "sha256": "120cc48b0679acc4dccd70e9dfcad04a95bd3b4bc9f5167d92f191e6008688fc"
+  },
+  {
+    "file": "reports/figures/efficientnet_b0_roc.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/efficientnet_b0/roc.png",
+    "sha256": "55edbc7ff134a97f0b93a9b8848ba4e7927d4d502f53f240470e2915b30510c0"
+  },
+  {
+    "file": "reports/figures/optuna_full_confusion.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/optuna_full/confusion.png",
+    "sha256": "eee8baf0cfaaec9cb551433fdf53ac81a3648724bd2daf56fe657dac49b89c43"
+  },
+  {
+    "file": "reports/figures/optuna_full_roc.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/optuna_full/roc.png",
+    "sha256": "52a958bc7c8b481e74cae1922e3979ac1eddb0748e4ef2a1f98495454f612b1d"
+  },
+  {
+    "file": "reports/figures/resnet50_confusion.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/resnet50/confusion.png",
+    "sha256": "f772a5fd2c0b35865f3404284c8c0f6d8503e669918c021049cf7a1e4cc114d4"
+  },
+  {
+    "file": "reports/figures/resnet50_roc.png",
+    "source_relative_path": "test_6122b562cf98b9f4/evaluation/classification/resnet50/roc.png",
+    "sha256": "ed96d5086ff3486b235a42b338589b7f0f3ea1e8c125075e2d07e6dd5f31a571"
   }
 ]

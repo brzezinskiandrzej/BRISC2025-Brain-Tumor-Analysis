@@ -118,6 +118,8 @@ Poniższa tabela jest generowana z zachowanego `validation_test_comparison.csv` 
 | segmentation / unetplusplus_last | Swoistość obrazowa | 98.22% | 99.28% |
 
 
+Zachowane wykresy ROC i macierze pomyłek pięciu klasyfikatorów z VI są dostępne bez pobierania modeli: [reports/figures](reports/figures/README.md).
+
 Historyczna walidacja etapu II: Macro F1 własnej CNN 94,08%, ResNet50 i EfficientNet-B0 99,33%. Klasyfikatory z II nie miały dostępnych wag w V; zachowano ich raport, a do V odtworzono baseline. Raportu II nie należy utożsamiać z późniejszymi checkpointami.
 
 Wyniki wskazują na spadek jakości między walidacją i testem; sama wysoka walidacja nie wystarcza do oceny generalizacji. Optuna i CLAHE nie zapewniły systematycznej przewagi dla wszystkich zadań. U-Net++ last wybrano przed testem ze względu na kompromis jakości segmentacji i swoistości. Własna CNN miała wyraźnie słabszy wynik testowy niż sieci transfer learning. Segmentatory `Optuna` i `Combined` w VI mają identyczne wagi i politykę — nie są niezależnymi modelami. Pełne porównania, przedziały ufności, ablation i wnioski: [RESULTS.md](docs/RESULTS.md).

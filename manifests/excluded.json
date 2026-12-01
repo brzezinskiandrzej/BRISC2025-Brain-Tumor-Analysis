@@ -237,52 +237,52 @@
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/cnn_baseline/confusion.png",
     "size": 24834,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/cnn_baseline/roc.png",
     "size": 33313,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/combined_full/confusion.png",
     "size": 24093,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/combined_full/roc.png",
     "size": 29314,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/efficientnet_b0/confusion.png",
     "size": 24753,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/efficientnet_b0/roc.png",
     "size": 29258,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/optuna_full/confusion.png",
     "size": 24249,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/optuna_full/roc.png",
     "size": 29316,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/resnet50/confusion.png",
     "size": 24185,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/evaluation/classification/resnet50/roc.png",
     "size": 29214,
-    "reason": "MRI/nakładka lub zbędny checkpoint/cache; oryginał zachowany"
+    "reason": "Wykres zbiorczy opublikowany w reports/figures; poza archiwami binarnymi"
   },
   {
     "path": "test_6122b562cf98b9f4/yolo_test_raw/images/test/brisc2025_test_00001_gl_ax_t1.png",

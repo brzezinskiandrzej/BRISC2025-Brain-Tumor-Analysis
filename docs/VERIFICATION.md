@@ -1,5 +1,7 @@
 # Weryfikacja przenośnej dystrybucji
 
+> Raport z etapu przygotowania dystrybucji. Późniejsze potwierdzenie CC BY 4.0 dla datasetu v6 opisano w [LICENSES_AND_PRIVACY.md](LICENSES_AND_PRIVACY.md), a zakończoną publikację i pobieranie w [PUBLISHED_VERIFICATION.md](PUBLISHED_VERIFICATION.md).
+
 Data: 1 grudnia 2026 r. Testy wykonano lokalnie w odrębnym katalogu i nowym venv; nie zmieniano oryginalnego środowiska.
 
 ## Instalacja i zgodność środowiska

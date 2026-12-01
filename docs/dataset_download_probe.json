@@ -1,0 +1,7 @@
+{
+  "handle": "briscdataset/brisc2025/versions/6",
+  "requested_file": "brisc2025/manifest.csv",
+  "raw_mri_downloaded": false,
+  "status": "PASS",
+  "sha256": "4eaa0c3b88ce1fd246d90382c1dcd1010cc126fff1bd3a4a415159661ca8b605"
+}

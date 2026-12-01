@@ -1,5 +1,7 @@
 # Audyt i selekcja artefaktów
 
+> Raport z etapu przygotowania dystrybucji. Późniejsze potwierdzenie CC BY 4.0 dla datasetu v6 opisano w [LICENSES_AND_PRIVACY.md](LICENSES_AND_PRIVACY.md), a zakończoną publikację i pobieranie w [PUBLISHED_VERIFICATION.md](PUBLISHED_VERIFICATION.md).
+
 Źródła odczytywano wyłącznie ze wskazanych katalogów projektu Ubuntu, przygotowanych danych, lokalnych wyników WSL, wyników na dysku C oraz konkretnego cache KaggleHub. Nie przeszukiwano niepowiązanych katalogów użytkownika ani całego C.
 
 ## Ubuntu i dysk C

@@ -1,0 +1,60 @@
+{
+  "repository": "https://github.com/brzezinskiandrzej/BRISC2025-Brain-Tumor-Analysis",
+  "release": "https://github.com/brzezinskiandrzej/BRISC2025-Brain-Tumor-Analysis/releases/tag/v1.0.0",
+  "private": true,
+  "release_published": true,
+  "tag": "v1.0.0",
+  "source_commit": "f4fb61c4233f51927a1b0d3de170377428aa710e",
+  "verified_main_commit": "d8b8332ee06968561985cd3df73bd42729642ef9",
+  "only_documentation_changed_after_tag": true,
+  "tracked_files": 82,
+  "release_assets": [
+    {
+      "name": "brisc2025-demo-v1.0.0.tar.gz",
+      "size": 485327849,
+      "digest": "sha256:62caea47948ad552396f3cec4d44b5aea331ad2892b813a46b4af78082ff15d8",
+      "state": "uploaded"
+    },
+    {
+      "name": "brisc2025-research-v1.0.0-part01.tar.gz",
+      "size": 1126165844,
+      "digest": "sha256:e3553d798c1367b6ff226b9fd3e8b6ff42c0469507168ce317670d060e753a76",
+      "state": "uploaded"
+    },
+    {
+      "name": "brisc2025-research-v1.0.0-part02.tar.gz",
+      "size": 963722311,
+      "digest": "sha256:f0ea6f89ec6dc78463c68afd82606c0f6b051c04d9f782c66c1fe97933c73824",
+      "state": "uploaded"
+    },
+    {
+      "name": "brisc2025-research-v1.0.0-part03.tar.gz",
+      "size": 873351744,
+      "digest": "sha256:5b9b76d432c3edb8246eb1eff64bae2b5d028633793efbb111f33a4afe3b9035",
+      "state": "uploaded"
+    },
+    {
+      "name": "LICENSES_ADDENDUM_v1.0.0.md",
+      "size": 2010,
+      "digest": "sha256:8bcc9de8483d664be04fddbd9df2311fb63c47b8cca065938e7c982d1e42eb67",
+      "state": "uploaded"
+    },
+    {
+      "name": "SHA256SUMS",
+      "size": 507,
+      "digest": "sha256:eac95bcb888146a7acfee45fe90a354b262e312292c47a0b704a87760564ac56",
+      "state": "uploaded"
+    }
+  ],
+  "metadata_check": "PASS",
+  "notebooks_in_git": 1,
+  "readme_matches_published_main": true,
+  "dependency_environment": "Reused separately installed distribution venv; installation already verified before publication.",
+  "demo_authenticated_download_extract_sha256": "PASS",
+  "published_demo_smoke_and_gradio_http": "PASS",
+  "dataset_v6_local_copy_integrity": "PASS",
+  "research_authenticated_download_extract_sha256": "PASS",
+  "published_sha256sums": "PASS",
+  "license_addendum_download_sha256": "PASS",
+  "private_after_download_checks": true
+}

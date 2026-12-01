@@ -288,4 +288,6 @@ Projekt jest udostępniany na warunkach **AGPL-3.0** zgodnie z decyzją właści
 
 Źródło danych należy cytować: Fateh i in., *BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification*, Scientific Data 13, 361 (2026), [DOI](https://doi.org/10.1038/s41597-026-06753-y); wcześniejszy [preprint](https://arxiv.org/abs/2506.14318). Wyniki w tym repozytorium pochodzą z projektu BRISC2025, nie z wyników referencyjnych autorów datasetu.
 
+Weryfikacja rzeczywistego pobrania obu pakietów z prywatnego Release i startu Demo w świeżym klonie: [PUBLISHED_VERIFICATION.md](docs/PUBLISHED_VERIFICATION.md).
+
 Audyt kopii Ubuntu i Windows, selekcja plików oraz zakres faktycznie wykonanych kontroli: [AUDIT.md](docs/AUDIT.md). Oryginałów badawczych nie nadpisywano ani nie usuwano.

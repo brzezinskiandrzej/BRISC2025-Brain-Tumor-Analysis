@@ -1,5 +1,7 @@
 # Raport przed zatwierdzeniem publikacji BRISC2025
 
+> Raport z etapu przygotowania dystrybucji. Późniejsze potwierdzenie CC BY 4.0 dla datasetu v6 opisano w [LICENSES_AND_PRIVACY.md](LICENSES_AND_PRIVACY.md), a zakończoną publikację i pobieranie w [PUBLISHED_VERIFICATION.md](PUBLISHED_VERIFICATION.md).
+
 **Stan: gotowe do przeglądu technicznego; push i upload nie zostały wykonane.**
 
 Repozytorium docelowe: `brzezinskiandrzej/BRISC2025-Brain-Tumor-Analysis`, main. GitHub CLI zalogowany jako właściciel, dostęp push/admin potwierdzony. Repozytorium jest obecnie **PRIVATE** — potwierdzono ponownie po zmianie wykonanej przez właściciela. Żadnych plików nie przesłano w okresie, gdy było publiczne. Nie ma dotychczas Release kolidującego z v1.0.0.

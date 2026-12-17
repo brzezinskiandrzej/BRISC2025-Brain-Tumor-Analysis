@@ -1,13 +1,8 @@
 # BRISC2025 — analiza guzów mózgu na MRI
 
 
-Kompletny projekt badawczy: przygotowanie danych, klasyfikacja, detekcja, segmentacja, optymalizacja, ewaluacja, Explainable AI i lokalny interfejs Gradio. Udostępniamy gotowe modele. **Uruchomienie demonstratora nie wymaga treningu, Optuny, Ablation Study ani pełnej ewaluacji.**
+Projekt badawczy: przygotowanie danych, klasyfikacja, detekcja, segmentacja, optymalizacja, ewaluacja, Explainable AI i lokalny interfejs Gradio. Udostępniamy gotowe modele. **Uruchomienie demonstratora nie wymaga treningu, Optuny, Ablation Study ani pełnej ewaluacji.**
 
-## Dostęp i przeznaczenie
-
-Projekt jest udostępniany w **prywatnym repozytorium wyłącznie zaproszonym członkom zespołu**, do niekomercyjnej pracy edukacyjnej. Nie jest planowane zewnętrzne udostępnianie aplikacji ani publiczny serwer. Ten opis określa zamierzone zastosowanie zespołu; kod, komponenty, wagi i dataset nadal podlegają warunkom wskazanym w LICENSE, NOTICE.md i dokumentacji licencji.
-
-Aby inny członek zespołu uzyskał dostęp, właściciel repozytorium musi zaprosić jego konto GitHub w ustawieniach dostępu repozytorium. Zaproszona osoba przyjmuje zaproszenie i loguje GitHub CLI na **własne konto** (`gh auth login`). Wtedy może klonować repozytorium oraz pobierać prywatny Release v1.0.0 według Quick Start. Sam link nie nadaje uprawnień; nie należy współdzielić tokenów ani konta właściciela.
 
 ## Quick Start
 
@@ -27,7 +22,7 @@ python scripts/run_demo.py
 
 Otwórz adres lokalny wypisany przez Gradio, zwykle `http://127.0.0.1:7860`. Pierwszy start wykonuje krótki smoke test na czterech obrazach. Pobieranie bibliotek i danych wymaga internetu; kolejne uruchomienia działają lokalnie. Brak plików zatrzymuje start z komunikatem — kod nie uruchamia treningu zastępczego.
 
-Jedyny notebook projektu: **[brisc2025_brain_tumor_FINAL_WSL_GPU2.ipynb](brisc2025_brain_tumor_FINAL_WSL_GPU2.ipynb)**. Skrypt startowy wykonuje jego aktywne komórki; nie zawiera osobnej implementacji modeli.
+Jedyny notebook projektu: **[brisc2025_brain_tumor_FINAL_WSL_GPU2.ipynb](brisc2025_brain_tumor_FINAL_WSL_GPU2.ipynb)**. Skrypt startowy wykonuje jego aktywne komórki, nie zawiera osobnej implementacji modeli.
 
 ## Cel i zakres
 
